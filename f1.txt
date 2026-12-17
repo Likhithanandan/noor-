@@ -1,1 +1,2 @@
 file 1 right
+new file added in local machine
